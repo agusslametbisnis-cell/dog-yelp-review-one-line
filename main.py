@@ -3,9 +3,9 @@
 import os
 
 ENTRY = (
-    "★★★☆☆ He shouts 'walkies!', puts his coat on, then answers emails "
-    "for 40 minutes. Two stars docked. Three kept for the Sunday egg he "
-    "fries 'by accident' while we both pretend."
+    "★★★☆☆ Shouts 'walkies!', coat on, then 40 minutes of emails while "
+    "I sit dressed for a life we no longer lead. Two stars docked; three "
+    "kept for the Sunday egg he fries 'by accident'."
 )
 
 
